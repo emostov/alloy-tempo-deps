@@ -9,3 +9,5 @@ alloy-eip7702 = { version = "0.6.3", default-features = false }
 alloy-primitives = { version = "1.4.1", default-features = false }
 alloy-rlp = { version = "0.3.12", default-features = false }
 alloy-dyn-abi = { version = "1.4.1", features = ["eip712"], default-features = false }
+# tempo transaction parsring
+tempo-primitives = { git = "https://github.com/tempoxyz/tempo.git", rev = "82cdff0bac84a177c2107c900aa1bb1c36978c6f", default-features = false }
